@@ -1,0 +1,244 @@
+body {
+    background: hsl(214, 58%, 94%);
+    color: #1f2933;
+    min-height: 100vh;
+}
+
+.site-header {
+    background: rgba(255, 255, 255, 0.9);
+    border-bottom: 1px solid rgba(31, 41, 51, 0.08);
+}
+
+.header-inner {
+    min-height: 68px;
+    display: flex;
+    align-items: center;
+}
+
+.brand {
+    color: #202936;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.brand-mark {
+    align-items: center;
+    background: #c9141d;
+    border-radius: 9px;
+    color: #fff;
+    display: inline-flex;
+    font-size: 0.8rem;
+    height: 34px;
+    justify-content: center;
+    letter-spacing: 0.05em;
+    width: 34px;
+}
+
+.app-container {
+    max-width: 700px;
+    margin: 64px auto 80px;
+}
+
+.intro {
+    margin-bottom: 28px;
+}
+
+.eyebrow {
+    color: #a50f17;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.intro-copy {
+    color: #52606d;
+    font-size: 1.1rem;
+    line-height: 1.75;
+    margin: 18px 0 0;
+    max-width: 650px;
+}
+
+.search-card {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.app-title {
+    font-weight: 700;
+    letter-spacing: -0.035em;
+    line-height: 1.12;
+}
+
+.section-title {
+    color: #202936;
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+
+.search-btn {
+    border-radius: 10px;
+    padding: 12px;
+    font-weight: 600;
+}
+
+.result-card {
+    border-radius: 15px;
+    background: #fff;
+}
+
+.result-item {
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.result-item:last-child {
+    border-bottom: none;
+}
+
+.result-label {
+    font-weight: 600;
+    color: #555;
+}
+
+.ifsc-code {
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+.btn.btn-primary {
+    background-color: #c9141d;
+    border-color: #c9141d;
+}
+
+.btn.btn-primary:hover,
+.btn.btn-primary:focus-visible {
+    background-color: #a50f17;
+    border-color: #a50f17;
+}
+
+.form-control:focus {
+    border-color: rgba(201, 20, 29, 0.55);
+    box-shadow: 0 0 0 0.25rem rgba(201, 20, 29, 0.14);
+}
+
+.seo-content,
+.faq {
+    margin-top: 68px;
+}
+
+.content-grid {
+    display: grid;
+    gap: 28px;
+    grid-template-columns: minmax(0, 1.35fr) minmax(220px, 0.65fr);
+}
+
+.seo-content h2,
+.faq h2 {
+    color: #202936;
+    font-size: 1.75rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 18px;
+}
+
+.seo-content p,
+.faq p,
+.site-footer p {
+    color: #52606d;
+    line-height: 1.75;
+}
+
+.checklist {
+    background: #202936;
+    border-radius: 18px;
+    color: #fff;
+    padding: 24px;
+}
+
+.checklist h2 {
+    color: #fff;
+    font-size: 1.2rem;
+}
+
+.checklist ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.checklist li {
+    line-height: 1.55;
+    margin-bottom: 12px;
+}
+
+.checklist li:last-child {
+    margin-bottom: 0;
+}
+
+.faq details {
+    background: rgba(255, 255, 255, 0.72);
+    border: 1px solid rgba(31, 41, 51, 0.1);
+    border-radius: 14px;
+    margin-top: 12px;
+    padding: 18px 20px;
+}
+
+.faq summary {
+    color: #202936;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.faq details p {
+    margin: 14px 0 0;
+}
+
+.site-footer {
+    background: #202936;
+    padding: 28px 0;
+}
+
+.site-footer p {
+    color: #d9e2ec;
+    font-size: 0.92rem;
+    margin: 0;
+    text-align: center;
+}
+
+.noscript-message {
+    background: #fff3cd;
+    bottom: 0;
+    color: #664d03;
+    left: 0;
+    padding: 12px;
+    position: fixed;
+    right: 0;
+    text-align: center;
+    z-index: 10;
+}
+
+@media (max-width: 700px) {
+    .app-container {
+        margin: 42px auto 60px;
+    }
+
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .seo-content,
+    .faq {
+        margin-top: 52px;
+    }
+
+    .app-title {
+        font-size: 2rem;
+    }
+
+}
